@@ -1,0 +1,1 @@
+worker: python hero_bot.py
